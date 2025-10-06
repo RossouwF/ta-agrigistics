@@ -1,0 +1,79 @@
+.container {
+  width: 100%;
+  padding: 20px;
+  color: var(--icon-gray);
+
+  .table-wrap {
+    padding: 8px 0;
+  }
+
+  .agri-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+
+    .is-right {
+      text-align: right !important;
+    }
+
+    thead {
+      background: transparent;
+
+      th {
+        padding: 14px;
+        text-align: left;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+        div {
+          display: flex;
+          lucide-icon {
+            margin-left: 10px;
+          }
+        }
+      }
+    }
+
+    tbody {
+      background: #fff;
+
+      td {
+        padding: 14px;
+        border: 0;
+        vertical-align: middle;
+      }
+
+      tr + tr td {
+        border-top: 2px solid var(--gray);
+      }
+
+      tr:hover {
+        background: var(--gray);
+      }
+
+      .cell-icon {
+        text-align: center;
+        width: 44px;
+      }
+
+      .empty {
+        text-align: center;
+        padding: 18px;
+        color: var(--icon-gray);
+      }
+    }
+  }
+
+  .bordered {
+    border: 2px solid var(--gray);
+    border-radius: 20px;
+  }
+
+  .is-primary {
+    color: var(--primary);
+    font-weight: 600;
+  }
+
+}

@@ -1,0 +1,201 @@
+[
+  {
+    "employee": {
+      "id": "E008",
+      "name": "Hannah Smoterich-Bar Jip",
+      "role": "General worker",
+      "department": "Team",
+      "number": "E008",
+      "earnings": {
+        "totalEarnings": 13140.68,
+        "totalDeductions": 12000.00,
+        "netTotal": 1140.68
+      },
+      "tax": {
+        "uif": 35.32,
+        "paye": 0.00,
+        "total": 35.32
+      }
+    },
+    "tasks": [
+      {
+        "icons": [
+          "circleAlert"
+        ],
+        "id": "T-001",
+        "name": "Drafting",
+        "description": "Lorem ipsum dolor",
+        "type": "Group 1",
+        "qty": 3,
+        "rate": 20.00,
+        "actions": [
+          "Primary Action"
+        ]
+      },
+      {
+        "id": "T-002",
+        "name": "Driving",
+        "description": "--",
+        "type": "Group 1",
+        "qty": 4,
+        "rate": 0.00,
+        "actions": []
+      },
+      {
+        "id": "T-003",
+        "name": "Cutting",
+        "description": "--",
+        "type": "Group 2",
+        "qty": 6,
+        "rate": 0.00,
+        "actions": []
+      },
+      {
+        "id": "T-004",
+        "name": "Task 1",
+        "description": "Lorem ipsum dolor",
+        "type": "Group 3",
+        "qty": 3,
+        "rate": 400.00,
+        "actions": []
+      },
+      {
+        "icons": [
+          "circleAlert"
+        ],
+        "id": "T-005",
+        "name": "Task 2",
+        "description": "-",
+        "type": "Group 2",
+        "qty": 4,
+        "rate": 599.00,
+        "actions": []
+      },
+      {
+        "id": "T-006",
+        "name": "Task 3",
+        "description": "Lorem ipsum dolor",
+        "type": "Group 3",
+        "qty": 6,
+        "rate": 60.00,
+        "actions": []
+      },
+      {
+        "id": "T-007",
+        "name": "Task 4",
+        "description": "Lorem ipsum dolor",
+        "type": "Group 2",
+        "qty": 3,
+        "rate": 80.00,
+        "actions": []
+      },
+      {
+        "id": "T-008",
+        "name": "Task 5",
+        "description": "Lorem ipsum dolor",
+        "type": "Group 1",
+        "qty": 4,
+        "rate": 100.00,
+        "actions": []
+      }
+    ]
+  },
+  {
+    "employee": {
+      "id": "E009",
+      "name": "Michael Daniels",
+      "role": "Supervisor",
+      "department": "Operations",
+      "number": "EMP-2009",
+      "earnings": {
+        "totalEarnings": 18500.00,
+        "totalDeductions": 2500.00,
+        "netTotal": 16000.00
+      },
+      "tax": {
+        "uif": 80.00,
+        "paye": 3200.00,
+        "total": 3280.00
+      }
+    },
+    "tasks": [
+      {
+        "id": "T-009",
+        "name": "Task 1",
+        "description": "Base operations",
+        "type": "Group 1",
+        "qty": 1,
+        "rate": 15000.00,
+        "actions": [
+          "view"
+        ]
+      },
+      {
+        "id": "T-010",
+        "name": "Task 2",
+        "description": "Shift allowance",
+        "type": "Group 2",
+        "qty": 1,
+        "rate": 3500.00,
+        "actions": []
+      },
+      {
+        "id": "T-011",
+        "name": "Cutting",
+        "description": "Protective gear deduction",
+        "type": "Group 10",
+        "qty": 1,
+        "rate": 2500.00,
+        "actions": []
+      }
+    ]
+  },
+  {
+    "employee": {
+      "id": "E010",
+      "name": "Sibongile Ndlovu",
+      "role": "Clerk",
+      "department": "Administration",
+      "number": "EMP-2010",
+      "earnings": {
+        "totalEarnings": 9200.00,
+        "totalDeductions": 800.00,
+        "netTotal": 8400.00
+      },
+      "tax": {
+        "uif": 40.00,
+        "paye": 1800.00,
+        "total": 1840.00
+      }
+    },
+    "tasks": [
+      {
+        "id": "T-012",
+        "name": "Drafting",
+        "description": "Data entry",
+        "type": "Group 1",
+        "qty": 1,
+        "rate": 7000.00,
+        "actions": []
+      },
+      {
+        "id": "T-013",
+        "name": "Task 3",
+        "description": "Filing records",
+        "type": "Group 3",
+        "qty": 1,
+        "rate": 2200.00,
+        "actions": []
+      },
+      {
+        "id": "T-014",
+        "name": "Task 4",
+        "description": "Late arrival deduction",
+        "type": "Group 10",
+        "qty": 1,
+        "rate": 800.00,
+        "actions": []
+      }
+    ]
+  }
+]

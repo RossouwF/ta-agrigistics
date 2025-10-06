@@ -1,0 +1,56 @@
+<div class="container">
+
+  <div class="table-wrap bordered">
+    <table class="agri-table">
+      <thead>
+      <tr>
+        @for (column of columns; track column.property) {
+          @if (column.enabled) {
+            <th (click)="onSort(column.property)" scope="col" [class.is-right]="column.align === 'right'">
+              <div>
+                {{ column.display }}
+                @if (sort.active === column?.property) {
+                  <lucide-icon [name]="sort.direction === 'asc' ? 'aArrowDown' : 'aArrowUp'" size="20"></lucide-icon>
+                }
+              </div>
+            </th>
+          }
+        }
+      </tr>
+      </thead>
+      <tbody>
+      <tr></tr>
+        @for (row of data; track row.id) {
+          <tr>
+            @for (column of columns; track column.property) {
+              @if (column.enabled && column.property !== 'icons') {
+                @if (column.currency) {
+                  <td
+                    [class.is-right]="column.align === 'right'">{{ (+((row?.[column.property]) ?? 0)) | currencyZARSpace}}
+                  </td>
+                } @else {
+                  <td
+                    [class.is-primary]="row.actions && row.actions.length > 0 && column.property === 'actions'"
+                    [class.is-right]="column.align === 'right'">
+                    {{ row[column.property] ?? '' }}
+                  </td>
+                }
+              } @else if (column.enabled && column.property === 'icons') {
+                <td class="cell-icon">
+                  @if (row[column.property]) {
+                    <lucide-icon [name]="String(row[column.property])" size="20"></lucide-icon>
+                  }
+                </td>
+              }
+            }
+          </tr>
+        } @empty {
+          <tr>
+            <td [attr.colspan]="columns.length" class="empty">No data</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+</div>

@@ -1,0 +1,15 @@
+<div class="container">
+
+  @for (line of overview; track $index) {
+    <div class="row">
+      <div class="left">
+        <lucide-icon [name]="line?.icon ?? 'ban'" [classList]="line.colourClass"></lucide-icon>
+      </div>
+      <div class="right">
+        <div class="text">{{ line.desc }}</div>
+        <div class="value">{{ line.value | currencyZARSpace}}</div>
+      </div>
+    </div>
+  }
+
+</div>

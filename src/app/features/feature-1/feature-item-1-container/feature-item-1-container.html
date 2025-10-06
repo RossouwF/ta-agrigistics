@@ -1,0 +1,18 @@
+<div class="container">
+
+  <div class="employee-container">
+    <app-employee [allItems]="allItems()"/>
+    <div class="divider"></div>
+    <div class="subheading">
+      <div>Overview</div>
+    </div>
+    <app-overview [overview]="earnings"/>
+    <app-overview [overview]="tax"/>
+  </div>
+
+
+  <div class="task-container">
+    <app-task-table [data]="tasks" [sort]="sort()"/>
+  </div>
+
+</div>

@@ -1,0 +1,31 @@
+<div class="container">
+
+  <div class="heading">
+
+    <div class="search-bar">
+      <lucide-icon name="search" size="18"></lucide-icon>
+      <input
+        #q
+        type="search"
+        placeholder="Search…"
+        [value]="query()"
+        (input)="onInput(q.value)"/>
+    </div>
+
+    <span></span>
+
+    <div class="actions">
+      <button type="button" class="secondary">Secondary</button>
+      <div class="divider-vertical">|</div>
+      <button type="button" class="primary">Primary</button>
+    </div>
+
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="table">
+    <app-shared-table [columns]="taskColumns" [data]="data" [sort]="sort"/>
+  </div>
+
+</div>

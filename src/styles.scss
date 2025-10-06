@@ -1,0 +1,47 @@
+/* You can add global styles to this file, and also import other style files */
+:root {
+  --primary: #176982;
+  --secondary: #617B9E;
+
+  --black: #000000;
+  --gray: #E6E6E6;
+  --white: #FFFFFF;
+
+  --icon-default: #F5F9EC;
+  --icon-default-text: #7A9933;
+  --icon-blue: #166983;
+  --icon-green: #A5C757;
+  --icon-red: #FF3D00;
+  --icon-gray: #666666;
+  --icon-gray-2: #EFF3F5;
+  --icon-hover: #DFE5EC;
+}
+
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+button.primary {
+  min-width: 110px;
+  min-height: 30px;
+  padding: 5px 20px;
+  border-radius: 5px;
+  background-color: var(--primary);
+  border: none;
+  color: var(--white);
+}
+
+button.secondary {
+  min-width: 110px;
+  min-height: 30px;
+  padding: 5px 20px;
+  border-radius: 5px;
+  background-color: var(--white);
+  border: var(--secondary) 2px solid;
+  color: var(--secondary);
+}

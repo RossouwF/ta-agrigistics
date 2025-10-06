@@ -1,0 +1,29 @@
+<div class="container">
+
+  <div class="arrows" (click)="onPreviousEmpClick()" (keydown)="onPreviousEmpClick()" tabindex="0">
+    <lucide-icon [name]="'arrowLeft'" size="24"></lucide-icon>
+  </div>
+
+  <div class="details">
+
+    <div class="row">
+      <div class="name text" [title]="currentEmp.name">{{ currentEmp.name }}</div>
+    </div>
+    <div class="row">
+      <div class="no">
+        <div>No.</div>
+        <div class="text">{{ currentEmp.id }}</div>
+      </div>
+      <div class="team">
+        <div>Team</div>
+        <div class="text">{{ currentEmp.role }}</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="arrows" (click)="onNextEmpClick()" (keydown)="onNextEmpClick()" tabindex="1">
+    <lucide-icon [name]="'arrowRight'" size="24"></lucide-icon>
+  </div>
+
+</div>

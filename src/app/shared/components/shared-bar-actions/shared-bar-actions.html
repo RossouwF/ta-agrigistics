@@ -1,0 +1,23 @@
+<div class="container">
+
+  <section class="actions">
+    @for (route of routes; track $index) {
+      <div class="action-item"
+           [class.disabled]="!route.enabled"
+           [attr.aria-disabled]="!route.enabled"
+           [attr.tabindex]="route.enabled ? 0 : -1"
+           (keydown)="route.enabled && onActionClick()"
+           (click)="route.enabled && onActionClick()">
+        <lucide-icon [name]="route.icon" size="24"></lucide-icon>
+        <div class="label">{{ route.title }}</div>
+      </div>
+      <div class="divider"></div>
+    } @empty {
+      <div class="menu-item disabled" aria-disabled="true">
+        <lucide-icon name="ban" size="24"></lucide-icon>
+        <div class="label">No Access to Features</div>
+      </div>
+    }
+  </section>
+
+</div>

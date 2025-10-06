@@ -1,0 +1,26 @@
+<div class="container">
+
+  <div class="logo">
+    <img src="../../../../assets/icons/favicon.svg" alt="logo">
+  </div>
+
+  <div class="menu">
+    @for (route of routes; track $index) {
+      <div class="menu-item"
+           [class.disabled]="!route.enabled"
+           [attr.aria-disabled]="!route.enabled"
+           [attr.tabindex]="route.enabled ? 0 : -1"
+           (keydown)="route.enabled && onMenuItemClick(route)"
+           (click)="route.enabled && onMenuItemClick(route)">
+        <lucide-icon [name]="route.icon" size="24"></lucide-icon>
+        <div class="label">{{ route.title }}</div>
+      </div>
+    } @empty {
+      <div class="menu-item disabled" aria-disabled="true">
+        <lucide-icon name="ban" size="24"></lucide-icon>
+        <div class="label">No Access to Features</div>
+      </div>
+    }
+  </div>
+
+</div>

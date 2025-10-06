@@ -1,0 +1,50 @@
+.container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+
+  .logo {
+    margin: 20px;
+
+    img {
+      max-width: 100%;
+    }
+  }
+
+  .menu {
+    border-top: 2px solid var(--gray);
+    flex-grow: 1;
+    color: var(--icon-gray);
+    font-weight: 600;
+
+    .menu-item {
+      margin: 10px;
+      border-radius: 20px;
+      padding: 15px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+
+      lucide-icon {
+        width: 100%;
+        text-align: center;
+      }
+
+      &:not(.disabled):hover {
+        background: var(--icon-hover);
+        color: var(--secondary);
+      }
+
+      &.disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        pointer-events: none;
+      }
+    }
+  }
+}

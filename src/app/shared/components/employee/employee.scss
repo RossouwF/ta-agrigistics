@@ -1,0 +1,63 @@
+.container {
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  color: var(--icon-gray);
+
+  .arrows {
+    padding-top: 15px;
+    cursor: pointer;
+
+    &:first-of-type {
+      padding-right: 10px;
+    }
+
+    &:last-of-type {
+      padding-left: 10px;
+    }
+  }
+
+  .details {
+    flex-grow: 1;
+    width: 100%;
+    max-width: calc(100% - 34px - 34px);
+
+    .row {
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+
+      div {
+        flex-grow: 1;
+      }
+
+      .text {
+        color: var(--black);
+      }
+
+      .name {
+        font-weight: 600;
+        font-size: 1.6rem;
+        margin: 10px 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .team,
+      .no {
+        font-weight: 400;
+
+        .text {
+          font-weight: 600;
+        }
+      }
+
+      .no {
+        max-width: 60px;
+      }
+    }
+  }
+}
